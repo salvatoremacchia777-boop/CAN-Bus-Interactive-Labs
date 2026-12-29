@@ -14,7 +14,7 @@ body{margin:0;background:linear-gradient(var(--grid) 4px,transparent 4px) 0 0/32
 .wrap{max-width:820px;margin:auto;padding:0 16px}
 h1,h2{line-height:1.1;margin:0}h1{font-size:clamp(36px,6vw,54px);display:inline-block;border-bottom:7px solid var(--copper);padding:0 .9em 8px 0}h2{font-size:30px}
 p{max-width:66ch;margin:0 0 .8em}a{color:var(--rust)}:focus-visible{outline:3px solid var(--rust);outline-offset:3px}
-header{padding:28px 0 24px}header p{margin:16px 0 0;font-size:21px}header .back{display:inline-block;margin:0 0 18px;font:400 15px "IBM Plex Mono",monospace}
+header{padding:28px 0 24px}header p{margin:16px 0 0;font-size:21px}header p+p{margin-top:8px}header .back{display:inline-block;margin:0 0 18px;font:400 15px "IBM Plex Mono",monospace}
 fieldset,.q{border:1px solid var(--slate);background:var(--panel);margin:0 0 18px;padding:0 18px 18px}
 legend,.q>label.t{float:left;width:calc(100% + 36px);margin:0 -18px 14px;padding:10px 18px;background:var(--slate);color:var(--cream);font-size:22px;font-weight:700;line-height:1.2}
 .q>label.t{display:block}fieldset>*,.q>*{clear:both}
@@ -26,14 +26,15 @@ textarea,input[type=text],select{font:inherit;color:inherit;width:100%;padding:9
 .sub{display:block;font-weight:700;color:var(--rust);margin:0 0 6px}.gap{margin-top:14px}
 button{font:inherit;font-weight:700;min-height:50px;padding:8px 24px;border:1px solid var(--slate);background:var(--bg);color:var(--ink);cursor:pointer}button:hover{background:var(--cream)}button.main{background:var(--copper);border-color:var(--copper)}button.main:hover{background:#d08f4b}
 .row{display:flex;flex-wrap:wrap;gap:10px;margin:14px 0}#msg{font-weight:700;color:var(--rust);min-height:1.5em}
-#done{border:1px solid var(--slate);background:var(--panel);padding:20px 18px;margin-bottom:18px}#done h2{margin-bottom:10px}#ans{background:var(--cream);padding:12px 14px;margin:0 0 14px}
+#done{border:1px solid var(--slate);background:var(--panel);padding:20px 18px;margin-bottom:18px}#done h2{margin-bottom:10px}#pub{border-top:7px solid var(--copper);margin-top:34px;padding-top:18px}#pub h2{margin-bottom:8px}#ans{background:var(--cream);padding:12px 14px;margin:0 0 14px}
 footer{margin-top:34px;background:var(--slate);color:var(--cream);padding:20px 0}footer p{margin:0;max-width:none}
 [hidden]{display:none!important}
 </style>
 </head>
 <body>
 <header><div class="wrap"><a class="back" href="./">All modules</a><br><h1>What should we fix?</h1>
-<p>About three minutes. One exact spot where a lesson lost you beats a five-star rating. Skip anything you like.</p></div></header>
+<p>About three minutes, and <b>your answers are private</b>. We use them to improve this course and to build better ones after it.</p>
+<p>One exact spot where a lesson lost you beats a five-star rating. Skip anything you like.</p></div></header>
 <main class="wrap">
 <form id="f" novalidate>
 <fieldset><legend>1. Which module is this about?</legend><div class="opts" id="mods"></div></fieldset>
@@ -57,22 +58,22 @@ footer{margin-top:34px;background:var(--slate);color:var(--cream);padding:20px 0
 <fieldset><legend>7. How much CAN had you done before this?</legend><div class="opts">
 <label><input type="radio" name="bg" value="None">None</label><label><input type="radio" name="bg" value="Read about it">Read about it</label><label><input type="radio" name="bg" value="Worked with it a few times">Worked with it a few times</label><label><input type="radio" name="bg" value="It's a regular part of my job">It’s a regular part of my job</label></div></fieldset>
 
-<div class="q"><label class="t" for="who">8. Who are you? (optional)</label><p class="hint" id="whoHint"></p><input type="text" id="who" name="who" maxlength="120" autocomplete="off"></div>
+<div class="q"><label class="t" for="who">8. Who are you? (optional)</label><p class="hint">Leave a name or email if you want a reply. Only we see it.</p><input type="text" id="who" name="who" maxlength="120" autocomplete="off"></div>
 
-<p id="how"></p>
-<div class="row"><button class="main" type="submit" id="send"></button><button type="button" id="copy">Copy my answers</button></div>
+<p>Your answers go to a private Google Form that only we can read. You don’t need an account, and we don’t collect your email unless you type it in.</p>
+<div class="row"><button class="main" type="submit" id="send">Send privately</button><button type="button" id="copy">Copy my answers</button></div>
 <p id="msg" role="status" aria-live="polite"></p>
 </form>
-<section id="done" hidden tabindex="-1"><h2 id="doneT"></h2><p id="doneP"></p><p id="ans" hidden></p><div class="row"><a href="./">Back to all modules</a></div></section>
+<section id="done" hidden tabindex="-1"><h2 id="doneT"></h2><p id="doneP"></p><p id="ans" hidden></p><p class="hint">Not sure it went through? <a href="https://docs.google.com/forms/d/e/1FAIpQLSfJLBRCgC5PC4l1By8nkShLQEICmnjqAFlSTSfKXHlYVdQJPA/viewform">Use the plain Google Form</a> instead.</p><div class="row"><a href="./">Back to all modules</a></div></section>
+<section id="pub"><h2>Rather say it in public?</h2><p>Found something broken, or have a complaint you want on the record? <a href="https://github.com/salvatoremacchia777-boop/CAN-Bus-Interactive-Labs/issues/new">Open an issue on GitHub</a>. Anyone can read it, and you need a GitHub account.</p></section>
 </main>
 <footer><div class="wrap"><p>CAN Bus Interactive Labs. Answers stay in this browser until you send them.</p></div></footer>
 <script>
 {
-/* Where answers go.
-   Leave ENDPOINT empty and the form opens a filled-in GitHub issue (public, needs a GitHub account).
-   Put a form service address here (for example https://formspree.io/f/xxxxxxxx) and answers go there privately. */
-const ENDPOINT='';
-const ISSUES='https://github.com/salvatoremacchia777-boop/CAN-Bus-Interactive-Labs/issues/new';
+/* Answers go to the "CAN Labs feedback" Google Form. Each name below is a question on this page and its field in that form.
+   The choices here must match the choices in the Google Form word for word, or Google rejects the answer. */
+const FORM='https://docs.google.com/forms/d/e/1FAIpQLSfJLBRCgC5PC4l1By8nkShLQEICmnjqAFlSTSfKXHlYVdQJPA/';
+const FIELD={mod:2134532964,far:1788252926,spot:143505068,what:1799404892,change:455440638,hard:864939691,bg:409431150,who:945014687,result:254978475,quick:145077566};
 const $=id=>document.getElementById(id),f=$('f'),KEY='canlab.feedback.v1';
 const M={'01':['The bus as a circuit','Power is off. A meter across CAN H and CAN L reads 120 Ω. What does that tell you?',['The bus is healthy','One terminator is missing or disconnected','CAN H is shorted to ground'],1,'One terminator is missing or disconnected. Two 120 Ω terminators in parallel read 60 Ω.'],
 '02':['What a message says','Pressure arrives as bytes 10 0E, lowest byte first, at 0.05 bar per count. What is the pressure?',['180 bar','205.5 bar','3,600 bar'],0,'180 bar. Low byte first makes it 0E10 hex, which is 3,600 counts, times 0.05.'],
@@ -80,10 +81,6 @@ const M={'01':['The bus as a circuit','Power is off. A meter across CAN H and CA
 '04':['When it goes wrong','Every message a module sends fails with an error. What happens to it?',['It keeps trying forever','It goes bus off after 32 failed tries','The other modules vote it off the bus'],1,'It goes bus off after 32 failed tries. Each failure adds 8 to its counter, and 256 is the limit.'],
 '05':['From sensor to hand-off','A sensor puts out up to 4.5 V. The divider is 10 kΩ on top and 15 kΩ on the bottom. What is the most the pin sees?',['1.8 V','2.7 V','4.5 V'],1,'2.7 V. The divider passes 15 of 25 parts, so 4.5 × 0.6.']};
 $('mods').innerHTML=Object.entries(M).map(([k,v])=>`<label><input type="radio" name="mod" value="${k}">${k} ${v[0]}</label>`).join('')+'<label><input type="radio" name="mod" value="all">The whole course</label>';
-const priv=!!ENDPOINT;
-$('send').textContent=priv?'Send feedback':'Continue on GitHub';
-$('how').innerHTML=priv?'Your answers go to the people who run this course and aren’t posted publicly.':'This opens a filled-in GitHub issue. Read it over there and press Create. You need a GitHub account, and <b>issues are public</b>.';
-$('whoHint').textContent=priv?'Leave a name or email if you want a reply.':'A name or job title is plenty. This will be public, so leave out your email.';
 const val=n=>{const e=f.elements[n];return e?(e.value||'').trim():''};
 function quick(keep){const m=M[val('mod')];$('qc').hidden=!m;if(!m){$('qo').innerHTML='';return}$('qt').textContent=m[1];$('qo').innerHTML=[...m[2],'Not sure'].map(o=>`<label><input type="radio" name="quick" value="${o}">${o}</label>`).join('');if(keep)[...f.querySelectorAll('[name=quick]')].forEach(i=>i.checked=i.value===keep)}
 const NAMES=['mod','far','spot','what','change','quick','hard','bg','who'];
@@ -94,21 +91,21 @@ const m0=new URLSearchParams(location.search).get('m');if(m0&&(M[m0]||m0==='all'
 for(const n of NAMES){if(!old[n]||n==='quick')continue;const e=f.elements[n];if(e instanceof RadioNodeList)[...e].forEach(i=>i.checked=i.value===old[n]);else e.value=old[n]}
 quick(old.quick);
 f.addEventListener('input',e=>{if(e.target.name==='mod')quick();$('msg').textContent='';save()});
-const title=d=>(M[d.mod]?`Module ${d.mod}`:'Course')+' feedback'+(d.spot?`: ${d.spot}`:'');
-function text(d){const m=M[d.mod],r=[['Module',m?`${d.mod} ${m[0]}`:d.mod==='all'?'The whole course':''],['How far',d.far],['Part',d.spot],['What happened',d.what],['Change first',d.change],['Quick check',m&&d.quick?`${d.quick} (${d.quick===m[2][m[3]]?'right':d.quick==='Not sure'?'not sure':'missed'})`:''],['How hard to follow',d.hard],['CAN before this',d.bg],['From',d.who]];
- return r.filter(x=>x[1]).map(x=>`**${x[0]}**\n${x[1]}`).join('\n\n')}
+const modName=d=>M[d.mod]?`${d.mod} ${M[d.mod][0]}`:d.mod==='all'?'The whole course':'';
+const result=d=>{const m=M[d.mod];return !m||!d.quick?'':d.quick==='Not sure'?'Not sure':d.quick===m[2][m[3]]?'Right':'Missed'};
+const text=d=>[['Module',modName(d)],['How far',d.far],['Part',d.spot],['What happened',d.what],['Change first',d.change],['Quick check',d.quick],['How hard to follow',d.hard],['CAN before this',d.bg],['From',d.who]].filter(x=>x[1]).map(x=>x.join(': ')).join('\n\n');
 async function copy(t){try{await navigator.clipboard.writeText(t);return true}catch{const a=document.createElement('textarea');a.value=t;document.body.append(a);a.select();let ok=false;try{ok=document.execCommand('copy')}catch{}a.remove();return ok}}
 const ready=d=>{if(NAMES.some(n=>n!=='mod'&&n!=='who'&&d[n]))return true;$('msg').textContent='Answer at least one question first. Question 3 helps most.';return false};
 function finish(d,h,p){$('doneT').textContent=h;$('doneP').textContent=p;const m=M[d.mod];$('ans').hidden=!(m&&d.quick);if(m&&d.quick)$('ans').textContent='Quick check answer: '+m[4];$('done').hidden=false;$('done').focus();$('done').scrollIntoView({block:'start'})}
 $('copy').onclick=async()=>{const d=data();if(!ready(d))return;$('msg').textContent=await copy(text(d))?'Copied.':'Your browser blocked copying. Select the text in the boxes instead.'};
 f.onsubmit=async e=>{e.preventDefault();const d=data();if(!ready(d))return;
- if(priv){const b=$('send');b.disabled=true;$('msg').textContent='Sending…';
-  try{const r=await fetch(ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json',Accept:'application/json'},body:JSON.stringify({subject:title(d),message:text(d),...d})});if(!r.ok)throw 0;try{localStorage.removeItem(KEY)}catch{}f.hidden=true;finish(d,'Got it, thanks','Your answers were sent.')}
-  catch{$('msg').textContent='That didn’t send. Your answers are still here, so try again in a minute, or copy them.'}b.disabled=false;return}
- let u=ISSUES+'?title='+encodeURIComponent(title(d))+'&body='+encodeURIComponent(text(d)),long=u.length>7500;
- if(long){copy(text(d));u=ISSUES+'?title='+encodeURIComponent(title(d))+'&body='+encodeURIComponent('Paste your copied answers here.')}
- window.open(u,'_blank','noopener');
- finish(d,'One step left',long?'Your answer is too long to carry over, so it was copied. Paste it into the GitHub tab that opened, then press Create.':'A GitHub tab opened with your answers filled in. Press Create there to post it. If no tab opened, allow pop-ups and press the button again.')};
+ const b=$('send'),q=new URLSearchParams(),out={...d,mod:modName(d),result:result(d)};
+ for(const k in FIELD)if(out[k])q.set('entry.'+FIELD[k],out[k]);
+ b.disabled=true;$('msg').textContent='Sending…';
+ /* Google doesn't let another site read its reply, so this only catches a failed connection. */
+ try{await fetch(FORM+'formResponse',{method:'POST',mode:'no-cors',body:q});try{localStorage.removeItem(KEY)}catch{}f.hidden=true;finish(d,'Sent, thanks','Your answers went to our private form.')}
+ catch{$('msg').innerHTML=`That didn’t send. Your answers are still here, so try again in a minute, or <a href="${FORM}viewform">use the plain Google Form</a>.`}
+ b.disabled=false};
 }
 </script>
 </body>

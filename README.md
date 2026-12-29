@@ -47,7 +47,9 @@ About 26 hours. Times are estimates and leave out the MATLAB and Simulink builds
 
 **[Fill in the three-minute form](https://salvatoremacchia777-boop.github.io/CAN-Bus-Interactive-Labs/feedback.html)**
 
-If something is wrong, confusing or missing, we want to hear it. If you work with CAN for a living, corrections are especially useful. You can also [open an issue](https://github.com/salvatoremacchia777-boop/CAN-Bus-Interactive-Labs/issues/new).
+Your answers are private. We use them to improve this course and to build better ones after it. If you work with CAN for a living, corrections are especially useful.
+
+Rather say it in public? [Open an issue](https://github.com/salvatoremacchia777-boop/CAN-Bus-Interactive-Labs/issues/new) for anything broken or a complaint you want on the record.
 
 ## Saving your work
 
