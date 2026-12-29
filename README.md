@@ -35,13 +35,19 @@ About 26 hours. Times are estimates and leave out the MATLAB and Simulink builds
 
 ## Sources
 
-[All sources, with PDFs where the publisher allows it](sources/README.md). Every rule and limit in the modules cites its source and page. The study methods behind the lessons are in [learning research](docs/learning-research.md).
+[All sources, with PDFs where the publisher allows it](sources/README.md). Every rule and limit in the modules cites its source and page.
 
 ## What has been checked
 
 - Key numbers were computed twice, by separate programs.
 - No other engineer has reviewed the modules, and nothing has been compared with a real CAN bus.
 - The trucks, messages and work requests are made up. On a real vehicle, follow its service manual.
+
+## Feedback wanted
+
+If something is wrong, confusing or missing, [open an issue](https://github.com/salvatoremacchia777-boop/CAN-Bus-Interactive-Labs/issues/new) and say which module and lab. If you work with CAN for a living, corrections are especially useful.
+
+## Saving your work
 
 Answers are stored only in your browser. Use **Save record** in "My report" to keep a copy.
 
