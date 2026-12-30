@@ -14,7 +14,7 @@ Five interactive modules on CAN bus. Each one starts with a job to sign off, the
 | **[04 When it goes wrong](https://salvatoremacchia777-boop.github.io/CAN-Bus-Interactive-Labs/modules/04-errors/)** | How should a silent module restart? | One bad bit, three witnesses; How bad is bad enough?; Choose how it comes back; Read the chip | [Plan](lesson-plans/04-errors.md) |
 | **[05 From sensor to hand-off](https://salvatoremacchia777-boop.github.io/CAN-Bus-Interactive-Labs/modules/05-test-cell/)** | Could someone else program it from your sheet? | Get 5 volts into a 3 volt chip; Set the limit so the peak stays below it; Design the message; Write the sheet someone else builds from | [Plan](lesson-plans/05-test-cell.md) |
 
-Every module opens with an illustrated lesson: ten short stops, each in plain language and in technical terms, with a technician’s, a designer’s and an engineer’s view. Every module also has a pre-check, a pencil problem you label and solve one step at a time, work orders, a wrap-up check, optional MATLAB and Simulink builds, and a lab report you can save.
+Every module opens with an illustrated lesson: ten short stops, each in plain language and in technical terms, with a technician’s, a designer’s and an engineer’s view. Along the way you answer from memory, sketch what you saw, and leave yourself notes. Whatever you miss comes back later. Every module also has a pre-check, a pencil problem you label and solve one step at a time, work orders, a wrap-up check, optional MATLAB and Simulink builds, and a lab report you can save.
 
 ## Ten-day plan
 
