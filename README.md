@@ -14,21 +14,21 @@ Five interactive modules on CAN bus. Each one starts with a job to sign off, the
 | **[04 When it goes wrong](https://salvatoremacchia777-boop.github.io/CAN-Bus-Interactive-Labs/modules/04-errors/)** | How should a silent module restart? | One bad bit, three witnesses; How bad is bad enough?; Choose how it comes back; Read the chip | [Plan](lesson-plans/04-errors.md) |
 | **[05 From sensor to hand-off](https://salvatoremacchia777-boop.github.io/CAN-Bus-Interactive-Labs/modules/05-test-cell/)** | Could someone else program it from your sheet? | Get 5 volts into a 3 volt chip; Set the limit so the peak stays below it; Design the message; Write the sheet someone else builds from | [Plan](lesson-plans/05-test-cell.md) |
 
-Every module also has a pre-check, a worked derivation, work orders, a wrap-up check, optional MATLAB and Simulink builds, and a lab report you can save.
+Every module opens with an illustrated lesson: ten short stops, each in plain language and in technical terms, with a technician’s, a designer’s and an engineer’s view. Every module also has a pre-check, a pencil problem you label and solve one step at a time, work orders, a wrap-up check, optional MATLAB and Simulink builds, and a lab report you can save.
 
 ## Ten-day plan
 
 | Day | Do | About |
 |---|---|---|
-| 1 | 01: reading, pre-check, words, derivation, Labs 1 and 2 | 2.5 h |
+| 1 | 01: reading, pre-check, lesson, words, Your turn, Labs 1 and 2 | 2.5 h |
 | 2 | 01: Labs 3 and 4, work orders, wrap-up, report | 2.5 h |
-| 3 | 02: reading, derivation, Labs 1 and 2 | 2.5 h |
+| 3 | 02: reading, lesson, Your turn, Labs 1 and 2 | 2.5 h |
 | 4 | 02: Labs 3 and 4, work orders, wrap-up, report. Retake the 01 wrap-up from memory | 2.5 h |
-| 5 | 03: reading, derivation, Labs 1 and 2 | 2.5 h |
+| 5 | 03: reading, lesson, Your turn, Labs 1 and 2 | 2.5 h |
 | 6 | 03: Labs 3 and 4, work orders, wrap-up, report | 2.5 h |
-| 7 | 04: reading, derivation, Labs 1 and 2. Retake the 02 wrap-up from memory | 2.5 h |
+| 7 | 04: reading, lesson, Your turn, Labs 1 and 2. Retake the 02 wrap-up from memory | 2.5 h |
 | 8 | 04: Labs 3 and 4, work orders, wrap-up, report | 2.5 h |
-| 9 | 05: reading, derivation, Labs 1 to 3 | 3 h |
+| 9 | 05: reading, lesson, Your turn, Labs 1 to 3 | 3 h |
 | 10 | 05: hand-off sheet, work orders, wrap-up, report | 3 h |
 
 About 26 hours. Times are estimates and leave out the MATLAB and Simulink builds.
